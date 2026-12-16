@@ -4,18 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Naveen Gouni portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for a senior backend engineer who builds LLM and RAG systems. It shows featured AI projects, a career timeline with measurable impact, a skills overview and contact links. Styled like a newspaper graphics page with a pale pink ground, teal and claret accents and an illustrated retrieval pipeline. Also known as a developer portfolio, personal site or online resume.">
+<meta name="claude:search" content="A personal portfolio website for a senior backend engineer who builds LLM and RAG systems. It shows featured AI projects, a career timeline with measurable impact, a skills overview and contact links. Styled as a dark engineering console with a deep navy ground, electric cyan and lime accents and an illustrated retrieval pipeline. Also known as a developer portfolio, personal site or online resume.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffe3dc,#1c1512);--ink:light-dark(#1a1817,#f6ebe6);--mute:light-dark(#5c4f4a,#bfaea7);--teal:light-dark(#0d7680,#3fb3bd);--claret:light-dark(#990f3d,#e05a86);--card:light-dark(#fff4f0,#271d19);--rule:light-dark(#1a1817,#f6ebe6)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#0b1020;--ink:#e8f1ff;--mute:#9fb0cc;--teal:#22d3ee;--claret:#a3e635;--card:#131a30;--rule:#22d3ee;--deep:#070b16;--on:#06121c}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;background-image:radial-gradient(circle at 1px 1px,rgba(34,211,238,.09) 1px,transparent 0);background-size:28px 28px}
 .band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
-h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.05;margin:0}
 h2{font-size:clamp(30px,4vw,44px);margin-bottom:28px;border-top:4px solid var(--rule);padding-top:14px}
 a{color:var(--teal)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--claret);outline-offset:3px}
@@ -25,14 +24,14 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--claret);outline-off
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid color-mix(in srgb,var(--ink) 20%,transparent)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid color-mix(in srgb,var(--teal) 30%,transparent)}
 nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
 nav b{font-weight:800;font-size:18px;margin-right:auto}
 nav a{color:var(--ink);text-decoration:none;font-weight:500;padding:10px 2px}
 nav a:hover{color:var(--claret)}
 @media(max-width:560px){nav .links a:not(.cta){display:none}}
-nav .cta{background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:4px}
-nav .cta:hover{color:var(--bg);background:var(--claret)}
+nav .cta{background:var(--teal);color:var(--on);padding:10px 16px;border-radius:4px}
+nav .cta:hover{color:var(--on);background:var(--claret)}
 </style>
 <nav><div class="wrap"><b>Naveen Gouni</b><span class="links" style="display:flex;gap:20px;flex-wrap:wrap"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a class="cta" href="#contact">Contact</a></span></div></nav>
 
@@ -44,13 +43,13 @@ nav .cta:hover{color:var(--bg);background:var(--claret)}
 .hero p.lead{font-size:18px;max-width:60ch;color:var(--mute);margin:0 0 26px}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
-.btn.p{background:var(--teal);border-color:var(--teal);color:#fff}
+.btn.p{background:var(--teal);border-color:var(--teal);color:var(--on)}
 .btn:hover{border-color:var(--claret)}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px;border-top:1px solid var(--ink);padding-top:16px}
-.stats b{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1;color:var(--teal)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px;border-top:1px solid color-mix(in srgb,var(--teal) 40%,transparent);padding-top:16px}
+.stats b{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(26px,3vw,36px);font-weight:700;line-height:1;color:var(--claret)}
 .stats span{font-size:14px;color:var(--mute)}
 .art{width:100%;height:auto;display:block}
-.art text{font-family:"Libre Franklin",sans-serif}
+.art text{font-family:Inter,sans-serif}
 </style>
 <header class="band hero"><div class="wrap">
   <div>
@@ -66,16 +65,16 @@ nav .cta:hover{color:var(--bg);background:var(--claret)}
   </div>
   <svg class="art" viewBox="0 0 560 470" role="img" aria-label="Illustration of a retrieval-augmented generation pipeline: documents are chunked into a vector store, retrieved, passed to an LLM, and returned as an answer with verified citations">
     <defs>
-      <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d7680"/><stop offset="1" stop-color="#0a5a62"/></linearGradient>
-      <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b3164d"/><stop offset="1" stop-color="#7d0c32"/></linearGradient>
+      <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#0e7490"/></linearGradient>
+      <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a3e635"/><stop offset="1" stop-color="#4d7c0f"/></linearGradient>
     </defs>
-    <circle cx="300" cy="235" r="215" fill="var(--card)"/>
+    <circle cx="300" cy="235" r="215" fill="var(--card)" stroke="#22d3ee" stroke-opacity=".25"/>
     <!-- docs -->
     <g transform="translate(40,70)">
       <ellipse cx="55" cy="150" rx="58" ry="9" fill="var(--ink)" opacity=".12"/>
       <rect x="22" y="0" width="80" height="104" rx="5" fill="#fff" stroke="var(--ink)" stroke-width="2" transform="rotate(8 62 52)"/>
       <rect x="10" y="12" width="80" height="104" rx="5" fill="#fff" stroke="var(--ink)" stroke-width="2"/>
-      <path d="M70 12v20h20" fill="#f3d6cd" stroke="var(--ink)" stroke-width="2"/>
+      <path d="M70 12v20h20" fill="#cbd5e1" stroke="var(--ink)" stroke-width="2"/>
       <g stroke="#1a1817" stroke-width="3" stroke-linecap="round" opacity=".55"><path d="M24 48h44M24 62h52M24 76h38M24 90h48"/></g>
       <text x="50" y="140" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Requirements</text>
     </g>
@@ -87,7 +86,7 @@ nav .cta:hover{color:var(--bg);background:var(--claret)}
       <ellipse cx="62" cy="128" rx="66" ry="10" fill="var(--ink)" opacity=".12"/>
       <path d="M0 20v80c0 11 28 20 62 20s62-9 62-20V20" fill="url(#g1)"/>
       <path d="M0 60c0 11 28 20 62 20s62-9 62-20" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
-      <ellipse cx="62" cy="20" rx="62" ry="20" fill="#3fb3bd"/>
+      <ellipse cx="62" cy="20" rx="62" ry="20" fill="#67e8f9"/>
       <g fill="#fff"><circle cx="40" cy="18" r="4"/><circle cx="60" cy="24" r="4"/><circle cx="82" cy="15" r="4"/><circle cx="70" cy="10" r="3"/></g>
       <path d="M8 30v64" stroke="#fff" stroke-opacity=".3" stroke-width="5" stroke-linecap="round"/>
       <text x="62" y="146" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Hybrid retrieval</text>
@@ -101,7 +100,7 @@ nav .cta:hover{color:var(--bg);background:var(--claret)}
       <g stroke="var(--ink)" stroke-width="3" stroke-linecap="round"><path d="M22 0v-12M48 0v-12M74 0v-12M100 0v-12M22 96v12M48 96v12M74 96v12M100 96v12"/></g>
       <rect x="0" y="0" width="124" height="96" rx="10" fill="url(#g2)"/>
       <rect x="6" y="6" width="112" height="10" rx="5" fill="#fff" opacity=".18"/>
-      <text x="62" y="58" text-anchor="middle" font-size="26" font-weight="800" fill="#fff">LLM</text>
+      <text x="62" y="58" text-anchor="middle" font-size="26" font-weight="800" fill="#06121c">LLM</text>
       <text x="62" y="132" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Grounded generation</text>
     </g>
     <!-- arrow left -->
@@ -114,14 +113,14 @@ nav .cta:hover{color:var(--bg);background:var(--claret)}
       <g stroke="#1a1817" stroke-width="3" stroke-linecap="round" opacity=".55"><path d="M16 24h100M16 40h128M16 56h84"/></g>
       <rect x="16" y="72" width="38" height="22" rx="11" fill="#0d7680"/><text x="35" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">[1]</text>
       <rect x="60" y="72" width="38" height="22" rx="11" fill="#0d7680"/><text x="79" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">[2]</text>
-      <circle cx="146" cy="84" r="14" fill="#990f3d"/><path d="M139 84l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="146" cy="84" r="14" fill="#a3e635"/><path d="M139 84l5 5 9-10" fill="none" stroke="#06121c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
       <text x="84" y="150" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Cited, verified answer</text>
     </g>
     <!-- eval gauge -->
     <g transform="translate(450,95)">
       <circle r="44" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/>
-      <path d="M-30 12 A32 32 0 0 1 30 12" fill="none" stroke="#3fb3bd" stroke-width="8" stroke-linecap="round"/>
-      <path d="M0 10L18-14" stroke="#990f3d" stroke-width="4" stroke-linecap="round"/><circle r="5" cy="10" fill="var(--ink)"/>
+      <path d="M-30 12 A32 32 0 0 1 30 12" fill="none" stroke="#22d3ee" stroke-width="8" stroke-linecap="round"/>
+      <path d="M0 10L18-14" stroke="#a3e635" stroke-width="4" stroke-linecap="round"/><circle r="5" cy="10" fill="var(--ink)"/>
       <text y="34" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">Hit@k · MRR</text>
       <text y="68" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Evals</text>
     </g>
@@ -129,20 +128,19 @@ nav .cta:hover{color:var(--bg);background:var(--claret)}
 </div></header>
 
 <style>
-#projects{background:var(--ink);color:var(--bg)}
-#projects h2{border-color:var(--bg)}
+#projects{background:var(--deep);color:var(--ink);border-block:1px solid color-mix(in srgb,var(--teal) 25%,transparent)}
 .proj{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
 @media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr)}}
-.pc{background:color-mix(in srgb,var(--bg) 7%,transparent);border-radius:8px;padding:clamp(20px,3vw,32px)}
+.pc{background:var(--card);border:1px solid color-mix(in srgb,var(--teal) 25%,transparent);border-radius:8px;padding:clamp(20px,3vw,32px)}
 .pc h3{font-size:clamp(22px,2.6vw,30px);margin:8px 0 12px}
-.pc .tag{font-size:14px;font-weight:600;color:light-dark(#7fd3da,#0d7680)}
+.pc .tag{font-size:14px;font-weight:600;color:var(--teal)}
 .pc p{margin:0 0 14px;opacity:.88}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
-.chips span{font-size:13px;padding:4px 10px;border-radius:99px;border:1px solid color-mix(in srgb,var(--bg) 40%,transparent)}
-.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0;border-top:1px solid color-mix(in srgb,var(--bg) 30%,transparent);padding-top:14px}
-.nums b{display:block;font-size:30px;font-weight:800;line-height:1;color:light-dark(#ff8fb3,#990f3d)}
+.chips span{font-size:13px;padding:4px 10px;border-radius:99px;border:1px solid color-mix(in srgb,var(--teal) 40%,transparent);color:var(--ink)}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0;border-top:1px solid color-mix(in srgb,var(--teal) 30%,transparent);padding-top:14px}
+.nums b{display:block;font-family:"Space Grotesk",sans-serif;font-size:30px;font-weight:700;line-height:1;color:var(--claret)}
 .nums span{font-size:13px;opacity:.8}
-.pc a{color:light-dark(#7fd3da,#0d7680);font-weight:600}
+.pc a{color:var(--teal);font-weight:600}
 .pc ul{padding-left:18px;margin:0 0 14px;opacity:.88}
 </style>
 <section class="band" id="projects"><div class="wrap">
@@ -173,17 +171,17 @@ nav .cta:hover{color:var(--bg);background:var(--claret)}
 
 <style>
 .tl{display:grid;gap:0}
-.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(16px,3vw,40px);padding:24px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(16px,3vw,40px);padding:24px 0;border-bottom:1px solid color-mix(in srgb,var(--teal) 20%,transparent)}
 @media(max-width:700px){.job{grid-template-columns:minmax(0,1fr);gap:6px}}
 .job .when{font-weight:600;color:var(--mute);font-size:15px}
-.job .co{font-size:22px;font-weight:800;color:var(--ink);line-height:1.15;margin-top:4px}
+.job .co{font-family:"Space Grotesk",sans-serif;font-size:22px;font-weight:700;color:var(--ink);line-height:1.15;margin-top:4px}
 .job h3{font-size:19px;font-weight:600;margin-bottom:4px}
-.job .ctx{color:var(--claret);font-weight:600;font-size:15px;margin-bottom:10px}
+.job .ctx{color:var(--teal);font-weight:600;font-size:15px;margin-bottom:10px}
 .job ul{margin:0;padding-left:18px}
 .job li{margin-bottom:6px}
-.job li b{color:var(--teal)}
+.job li b{color:var(--claret)}
 .more{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.more div{background:var(--card);border-radius:8px;padding:16px 18px;font-size:15px}
+.more div{background:var(--card);border:1px solid color-mix(in srgb,var(--teal) 20%,transparent);border-radius:8px;padding:16px 18px;font-size:15px}
 .more strong{display:block}
 .more span{color:var(--mute);font-size:14px}
 </style>
@@ -194,11 +192,11 @@ nav .cta:hover{color:var(--bg);background:var(--claret)}
 </div></section>
 
 <style>
-#skills{background:var(--card)}
+#skills{background:var(--deep)}
 .sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
 .sk h3{font-size:18px;margin-bottom:12px;color:var(--teal)}
-.sk .chips span{border-color:color-mix(in srgb,var(--ink) 30%,transparent);color:var(--ink);background:var(--bg)}
-.edu{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px 40px;border-top:1px solid var(--ink);padding-top:16px}
+.sk .chips span{border-color:color-mix(in srgb,var(--teal) 35%,transparent);color:var(--ink);background:var(--card)}
+.edu{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px 40px;border-top:1px solid color-mix(in srgb,var(--teal) 40%,transparent);padding-top:16px}
 .edu b{display:block}
 .edu span{color:var(--mute);font-size:15px}
 </style>
@@ -212,13 +210,13 @@ nav .cta:hover{color:var(--bg);background:var(--claret)}
 </div></section>
 
 <style>
-#contact{background:var(--teal);color:#fff}
-#contact h2{border-color:#fff}
+#contact{background:var(--teal);color:var(--on)}
+#contact h2{border-color:var(--on)}
 #contact p{font-size:19px;max-width:58ch;margin:0 0 24px}
 .cl{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.cl a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid #fff;color:#fff}
-.cl a.p{background:#fff;color:#0a5a62}
-.cl button{min-height:46px;padding:0 18px;border-radius:4px;border:2px solid #fff;background:transparent;color:#fff;font:600 16px "Libre Franklin",sans-serif;cursor:pointer}
+.cl a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--on);color:var(--on)}
+.cl a.p{background:var(--on);color:var(--teal)}
+.cl button{min-height:46px;padding:0 18px;border-radius:4px;border:2px solid var(--on);background:transparent;color:var(--on);font:600 16px Inter,sans-serif;cursor:pointer}
 .addr{margin-top:14px;font-size:16px;opacity:.9}
 footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:center}
 </style>
