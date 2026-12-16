@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naveen Gouni portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a senior backend engineer who builds LLM and RAG systems. It shows featured AI projects, a career timeline with measurable impact, a skills overview and contact links. Styled like a newspaper graphics page with a pale pink ground, teal and claret accents and an illustrated retrieval pipeline. Also known as a developer portfolio, personal site or online resume.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffe3dc,#1c1512);--ink:light-dark(#1a1817,#f6ebe6);--mute:light-dark(#5c4f4a,#bfaea7);--teal:light-dark(#0d7680,#3fb3bd);--claret:light-dark(#990f3d,#e05a86);--card:light-dark(#fff4f0,#271d19);--rule:light-dark(#1a1817,#f6ebe6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:28px;border-top:4px solid var(--rule);padding-top:14px}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--claret);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid color-mix(in srgb,var(--ink) 20%,transparent)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav b{font-weight:800;font-size:18px;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;font-weight:500;padding:10px 2px}
+nav a:hover{color:var(--claret)}
+@media(max-width:560px){nav .links a:not(.cta){display:none}}
+nav .cta{background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:4px}
+nav .cta:hover{color:var(--bg);background:var(--claret)}
+</style>
+<nav><div class="wrap"><b>Naveen Gouni</b><span class="links" style="display:flex;gap:20px;flex-wrap:wrap"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a class="cta" href="#contact">Contact</a></span></div></nav>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(38px,5.4vw,56px);margin:10px 0 18px}
+.hero .role{color:var(--claret);font-weight:600;font-size:18px}
+.hero p.lead{font-size:18px;max-width:60ch;color:var(--mute);margin:0 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.p{background:var(--teal);border-color:var(--teal);color:#fff}
+.btn:hover{border-color:var(--claret)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px;border-top:1px solid var(--ink);padding-top:16px}
+.stats b{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1;color:var(--teal)}
+.stats span{font-size:14px;color:var(--mute)}
+.art{width:100%;height:auto;display:block}
+.art text{font-family:"Libre Franklin",sans-serif}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>
+    <div class="role">Senior Backend Engineer · LLM &amp; RAG Systems</div>
+    <h1>I ship AI features that real users depend on.</h1>
+    <p class="lead">Six years building production backends in Python, Java and PostgreSQL on AWS. Lately: LLM features live for 500K+ users, Claude-driven root-cause analysis on a 50M-record pipeline, and RAG platforms with citation guardrails and retrieval evals.</p>
+    <div class="btns"><a class="btn p" href="#projects">See my work</a><a class="btn" href="mailto:naveenkumargouni00@gmail.com">Email me</a></div>
+    <div class="stats">
+      <div><b>500K+</b><span>users on an LLM feature I shipped</span></div>
+      <div><b>50M+</b><span>records a month through my pipeline</span></div>
+      <div><b>6+ yrs</b><span>production engineering</span></div>
+    </div>
+  </div>
+  <svg class="art" viewBox="0 0 560 470" role="img" aria-label="Illustration of a retrieval-augmented generation pipeline: documents are chunked into a vector store, retrieved, passed to an LLM, and returned as an answer with verified citations">
+    <defs>
+      <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d7680"/><stop offset="1" stop-color="#0a5a62"/></linearGradient>
+      <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b3164d"/><stop offset="1" stop-color="#7d0c32"/></linearGradient>
+    </defs>
+    <circle cx="300" cy="235" r="215" fill="var(--card)"/>
+    <!-- docs -->
+    <g transform="translate(40,70)">
+      <ellipse cx="55" cy="150" rx="58" ry="9" fill="var(--ink)" opacity=".12"/>
+      <rect x="22" y="0" width="80" height="104" rx="5" fill="#fff" stroke="var(--ink)" stroke-width="2" transform="rotate(8 62 52)"/>
+      <rect x="10" y="12" width="80" height="104" rx="5" fill="#fff" stroke="var(--ink)" stroke-width="2"/>
+      <path d="M70 12v20h20" fill="#f3d6cd" stroke="var(--ink)" stroke-width="2"/>
+      <g stroke="#1a1817" stroke-width="3" stroke-linecap="round" opacity=".55"><path d="M24 48h44M24 62h52M24 76h38M24 90h48"/></g>
+      <text x="50" y="140" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Requirements</text>
+    </g>
+    <!-- arrow -->
+    <path d="M150 140 C185 140 190 110 222 110" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="6 6"/>
+    <path d="M216 103l10 7-10 7" fill="none" stroke="var(--ink)" stroke-width="2.5"/>
+    <!-- vector store -->
+    <g transform="translate(232,50)">
+      <ellipse cx="62" cy="128" rx="66" ry="10" fill="var(--ink)" opacity=".12"/>
+      <path d="M0 20v80c0 11 28 20 62 20s62-9 62-20V20" fill="url(#g1)"/>
+      <path d="M0 60c0 11 28 20 62 20s62-9 62-20" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+      <ellipse cx="62" cy="20" rx="62" ry="20" fill="#3fb3bd"/>
+      <g fill="#fff"><circle cx="40" cy="18" r="4"/><circle cx="60" cy="24" r="4"/><circle cx="82" cy="15" r="4"/><circle cx="70" cy="10" r="3"/></g>
+      <path d="M8 30v64" stroke="#fff" stroke-opacity=".3" stroke-width="5" stroke-linecap="round"/>
+      <text x="62" y="146" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Hybrid retrieval</text>
+    </g>
+    <!-- arrow down -->
+    <path d="M294 210 C294 240 330 245 340 262" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="6 6"/>
+    <path d="M331 260l11 5 1-12" fill="none" stroke="var(--ink)" stroke-width="2.5"/>
+    <!-- LLM chip -->
+    <g transform="translate(300,262)">
+      <ellipse cx="62" cy="112" rx="70" ry="10" fill="var(--ink)" opacity=".12"/>
+      <g stroke="var(--ink)" stroke-width="3" stroke-linecap="round"><path d="M22 0v-12M48 0v-12M74 0v-12M100 0v-12M22 96v12M48 96v12M74 96v12M100 96v12"/></g>
+      <rect x="0" y="0" width="124" height="96" rx="10" fill="url(#g2)"/>
+      <rect x="6" y="6" width="112" height="10" rx="5" fill="#fff" opacity=".18"/>
+      <text x="62" y="58" text-anchor="middle" font-size="26" font-weight="800" fill="#fff">LLM</text>
+      <text x="62" y="132" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Grounded generation</text>
+    </g>
+    <!-- arrow left -->
+    <path d="M296 330 C250 330 240 330 214 330" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="6 6"/>
+    <path d="M222 323l-10 7 10 7" fill="none" stroke="var(--ink)" stroke-width="2.5"/>
+    <!-- answer card -->
+    <g transform="translate(40,268)">
+      <ellipse cx="85" cy="128" rx="88" ry="10" fill="var(--ink)" opacity=".12"/>
+      <rect x="0" y="0" width="168" height="112" rx="8" fill="#fff" stroke="var(--ink)" stroke-width="2"/>
+      <g stroke="#1a1817" stroke-width="3" stroke-linecap="round" opacity=".55"><path d="M16 24h100M16 40h128M16 56h84"/></g>
+      <rect x="16" y="72" width="38" height="22" rx="11" fill="#0d7680"/><text x="35" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">[1]</text>
+      <rect x="60" y="72" width="38" height="22" rx="11" fill="#0d7680"/><text x="79" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">[2]</text>
+      <circle cx="146" cy="84" r="14" fill="#990f3d"/><path d="M139 84l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="84" y="150" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Cited, verified answer</text>
+    </g>
+    <!-- eval gauge -->
+    <g transform="translate(450,95)">
+      <circle r="44" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/>
+      <path d="M-30 12 A32 32 0 0 1 30 12" fill="none" stroke="#3fb3bd" stroke-width="8" stroke-linecap="round"/>
+      <path d="M0 10L18-14" stroke="#990f3d" stroke-width="4" stroke-linecap="round"/><circle r="5" cy="10" fill="var(--ink)"/>
+      <text y="34" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ink)">Hit@k · MRR</text>
+      <text y="68" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink)">Evals</text>
+    </g>
+  </svg>
+</div></header>
+
+<style>
+#projects{background:var(--ink);color:var(--bg)}
+#projects h2{border-color:var(--bg)}
+.proj{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+@media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr)}}
+.pc{background:color-mix(in srgb,var(--bg) 7%,transparent);border-radius:8px;padding:clamp(20px,3vw,32px)}
+.pc h3{font-size:clamp(22px,2.6vw,30px);margin:8px 0 12px}
+.pc .tag{font-size:14px;font-weight:600;color:light-dark(#7fd3da,#0d7680)}
+.pc p{margin:0 0 14px;opacity:.88}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chips span{font-size:13px;padding:4px 10px;border-radius:99px;border:1px solid color-mix(in srgb,var(--bg) 40%,transparent)}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0;border-top:1px solid color-mix(in srgb,var(--bg) 30%,transparent);padding-top:14px}
+.nums b{display:block;font-size:30px;font-weight:800;line-height:1;color:light-dark(#ff8fb3,#990f3d)}
+.nums span{font-size:13px;opacity:.8}
+.pc a{color:light-dark(#7fd3da,#0d7680);font-weight:600}
+.pc ul{padding-left:18px;margin:0 0 14px;opacity:.88}
+</style>
+<section class="band" id="projects"><div class="wrap">
+  <h2>Featured AI projects</h2>
+  <div class="proj">
+    <article class="pc">
+      <div class="tag">Full-stack RAG platform</div>
+      <h3>AI Quality Engineering Copilot</h3>
+      <p>Upload requirements and get back schema-validated test cases, each one cited to its source. A guardrail checks every citation before an answer is returned.</p>
+      <ul>
+        <li>Traceability, conflict detection and impact analysis across requirements</li>
+        <li>JWT auth with role-based access and PII masking</li>
+        <li>A RAG evaluation harness measuring Hit@k and MRR; Dockerized and gated in CI</li>
+      </ul>
+      <div class="nums"><div><b>94</b><span>backend tests</span></div><div><b>21</b><span>Playwright checks</span></div><div><b>Hit@k</b><span>and MRR retrieval evals</span></div></div>
+      <div class="chips"><span>FastAPI</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>ChromaDB</span><span>Docker</span></div>
+      <a href="https://github.com/naveen578-hub/ai-quality-engineering-copilot" id="copilot-link">View on GitHub →</a>
+    </article>
+    <article class="pc">
+      <div class="tag">In progress · private repo</div>
+      <h3>RAGGuard</h3>
+      <p>A modular platform for production-grade RAG quality and reliability, with hybrid retrieval, grounded generation, evaluation and observability as separate, swappable layers.</p>
+      <div class="chips"><span>FastAPI</span><span>Redis</span><span>Hybrid retrieval</span><span>Observability</span></div>
+      <p style="margin-top:22px">Happy to walk through the architecture in an interview.</p>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.tl{display:grid;gap:0}
+.job{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:clamp(16px,3vw,40px);padding:24px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr);gap:6px}}
+.job .when{font-weight:600;color:var(--mute);font-size:15px}
+.job .co{font-size:22px;font-weight:800;color:var(--ink);line-height:1.15;margin-top:4px}
+.job h3{font-size:19px;font-weight:600;margin-bottom:4px}
+.job .ctx{color:var(--claret);font-weight:600;font-size:15px;margin-bottom:10px}
+.job ul{margin:0;padding-left:18px}
+.job li{margin-bottom:6px}
+.job li b{color:var(--teal)}
+.more{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.more div{background:var(--card);border-radius:8px;padding:16px 18px;font-size:15px}
+.more strong{display:block}
+.more span{color:var(--mute);font-size:14px}
+</style>
+<section class="band" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="tl" id="tl"></div>
+  <div class="more" id="more"></div>
+</div></section>
+
+<style>
+#skills{background:var(--card)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+.sk h3{font-size:18px;margin-bottom:12px;color:var(--teal)}
+.sk .chips span{border-color:color-mix(in srgb,var(--ink) 30%,transparent);color:var(--ink);background:var(--bg)}
+.edu{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px 40px;border-top:1px solid var(--ink);padding-top:16px}
+.edu b{display:block}
+.edu span{color:var(--mute);font-size:15px}
+</style>
+<section class="band" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="sk" id="sk"></div>
+  <div class="edu">
+    <div><b>M.S. Computer Science</b><span>Governors State University · 2022</span></div>
+    <div><b>B.Tech Computer Science</b><span>CMR Institute of Technology · 2019</span></div>
+  </div>
+</div></section>
+
+<style>
+#contact{background:var(--teal);color:#fff}
+#contact h2{border-color:#fff}
+#contact p{font-size:19px;max-width:58ch;margin:0 0 24px}
+.cl{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.cl a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid #fff;color:#fff}
+.cl a.p{background:#fff;color:#0a5a62}
+.cl button{min-height:46px;padding:0 18px;border-radius:4px;border:2px solid #fff;background:transparent;color:#fff;font:600 16px "Libre Franklin",sans-serif;cursor:pointer}
+.addr{margin-top:14px;font-size:16px;opacity:.9}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);text-align:center}
+</style>
+<section class="band" id="contact"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p>I'm open to senior backend, full-stack and AI engineering roles. If you're building LLM features that need to work in production, I'd love to hear about it.</p>
+  <div class="cl">
+    <a class="p" href="mailto:naveenkumargouni00@gmail.com">Email me</a>
+    <a href="https://github.com/naveen578-hub" id="gh-link">GitHub</a>
+    <button type="button" id="copy">Copy email</button>
+  </div>
+  <div class="addr">naveenkumargouni00@gmail.com</div>
+</div></section>
+<footer>© 2026 Naveen Kumar Reddy Gouni</footer>
+
+<script>
+{
+const jobs=[
+ {when:"Aug 2026 – Present",co:"Evernorth Health Services",role:"Senior Software Engineer",ctx:"Cigna Clearance & Intake Platform · Remote",pts:["Engineer reusable automation framework code for web apps and REST APIs across intake, insurance clearance and prescription-processing services.","Validate REST API contracts, error handling and patient/case ID mapping across services, with SQL checks for end-to-end data consistency.","Debug routing and task-assignment defects with developers, verifying fixes through regression and end-to-end runs on every deployment."]},
+ {when:"Dec 2024 – Aug 2026",co:"UPS",role:"Senior Developer",ctx:"AI-powered ETL platform · 50M+ records/month",pts:["Integrated Claude (Anthropic API) to automate root-cause analysis of pipeline anomalies, cutting mean time to diagnosis by <b>40%</b>.","Owned design of a distributed pipeline with exactly-once semantics and saga rollback, plus multi-region DR (15-min RTO, zero data loss), cutting failure rate by <b>85%</b>.","Mentored junior developers and wrote onboarding guides so new engineers shipped changes independently."]},
+ {when:"Jan 2024 – Jul 2024",co:"Samsung Research America",role:"Mid-Senior Developer (Contract)",ctx:"SmartThings Digital Care Hub · 100K+ devices",pts:["Shipped an OpenAI-powered natural-language query feature to <b>500K+ users</b> in 15 countries, on a full-stack microservice I designed from scratch (Kotlin, Angular/React).","GraphQL/DataLoader batching cut API latency by <b>65%</b>."]},
+ {when:"Jan 2022 – Sep 2023",co:"UBS",role:"Full-Stack Developer",ctx:"Portfolio analytics platform · 500K+ users",pts:["Built and owned an AWS-native data platform at <b>99.9%</b> uptime; cut report generation from 8s to under 1s through PostgreSQL query and index tuning.","Drove a roadmap defining API standards across 4 teams; led design reviews and coached junior engineers."]}
+];
+const more=[
+ ["Infosys · Automation Developer","Jul–Nov 2024 · data-quality checks for a trade & risk reporting pipeline"],
+ ["Freddie Mac · Full-Stack Engineer","Oct–Dec 2023 · Scala backend API for a banking web app"],
+ ["Infosys · Java Full-Stack Developer","Jul 2019–Nov 2020 · ETL workflows and REST APIs for a 50K+ employee HR platform"]
+];
+const skills=[
+ ["AI / LLM",["Anthropic Claude API","OpenAI API","RAG","Hybrid retrieval","Embeddings","LLM evals (Hit@k, MRR)","Guardrails","Agentic workflows","Prompt engineering"]],
+ ["Backend & APIs",["Python · FastAPI","Java · Spring Boot","Kotlin","Scala","Node.js","REST","GraphQL","Microservices","Event-driven systems","Saga pattern"]],
+ ["Data",["PostgreSQL (expert)","MySQL","Redshift","DynamoDB","Redis","ChromaDB","SQL tuning"]],
+ ["Frontend",["React","TypeScript","JavaScript","Angular","HTML/CSS","Playwright"]],
+ ["Cloud & DevOps",["AWS: EC2, ECS, Lambda, RDS, S3","Step Functions","API Gateway","Docker","Kubernetes (EKS)","GitHub Actions"]]
+];
+document.getElementById('tl').innerHTML=jobs.map(j=>`<div class="job"><div><div class="when">${j.when}</div><div class="co">${j.co}</div></div><div><h3>${j.role}</h3><div class="ctx">${j.ctx}</div><ul>${j.pts.map(p=>`<li>${p}</li>`).join('')}</ul></div></div>`).join('');
+document.getElementById('more').innerHTML=more.map(([a,b])=>`<div><strong>${a}</strong><span>${b}</span></div>`).join('');
+document.getElementById('sk').innerHTML=skills.map(([h,l])=>`<div><h3>${h}</h3><div class="chips">${l.map(s=>`<span>${s}</span>`).join('')}</div></div>`).join('');
+const btn=document.getElementById('copy');
+btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('naveenkumargouni00@gmail.com');btn.textContent='Copied'}catch(e){btn.textContent='Copy failed — see below'}setTimeout(()=>btn.textContent='Copy email',2000)});
+}
+</script>
+</body>
+</html>
